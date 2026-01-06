@@ -1,9 +1,9 @@
 Comecei o curso para aprender mais sobre programação e expandir minha área de atuação, então nas últimas aulas do curso foi desenvolvido uma página inteira e funcional, com o objetivo de aprofundar os comandos básicos de HTML e CSS.
-# Portfólio 
+# Página 
 
-Olá, Bem vindo ao meu projeto de portfólio.
+Olá, Bem vindo ao meu projeto de uma página.
 
-![image](https://user-images.githubusercontent.com/77756047/211304452-220fedf0-f91b-490f-8a65-a60ce860bc5c.png)
+![image](https://github.com/renan05almeida/Projeto_AluraPlus/blob/main/Assets/Captura%20de%20tela%202026-01-06%20141031.png)
 
 ## Ferramentas utilizadas:
 
